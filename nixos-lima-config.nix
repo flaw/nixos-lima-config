@@ -62,6 +62,7 @@ in
       unstablePkgs.uv
       unstablePkgs.bun
       unstablePkgs.pi-coding-agent
+      unstablePkgs.nodejs_26
       localPackages.check-config-reboot
       localPackages.sync-config
     ];
