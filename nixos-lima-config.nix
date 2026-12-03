@@ -64,6 +64,7 @@ in
       unstablePkgs.pi-coding-agent
       unstablePkgs.nodejs_26
       unstablePkgs.github-cli
+      unstablePkgs.ripgrep
       localPackages.check-config-reboot
       localPackages.sync-config
     ];
